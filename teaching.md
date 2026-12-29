@@ -13,3 +13,6 @@ This course explores advanced techniques for analyzing and modeling spatial data
 **GGIS 527: Geospatial Artificial Intelligence & Machine Learning** (Fall 2026)
 In this course, students will learn a variety of Geospatial AI and Machine Learning algorithms (e.g., support vector machines, neural networks) and their applications in geography and related areas. Students will gain hands-on experience with geospatial data and tools to detect patterns, clusters, and classes, as well as perform geotext mining and image processing using cutting-edge AI/ML methods.
 
+
+**GGIS 595: Advanced Geospatial AI** (Spring 2027)
+This course introduces advanced theories and practices for developing and evaluating geospatial artificial intelligence (AI) methods. Students will learn geospatial AI for representing complex spatial information, modeling spatiotemporal dynamics, and reasoning across text and imagery. Key topics include spatial representation learning, spatiotemporal AI, explainability, fairness, and foundation models. Students will develop the skills needed to implement geospatial AI systems and interpret their results in applied contexts.
